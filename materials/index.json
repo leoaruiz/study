@@ -18,7 +18,15 @@
     {
       "id": "pa291",
       "name": "PA291 Certifying Officer",
-      "files": []
+      "files": [
+        "pa291/Lesson-1-Role-of-the-Certifying-Officer.md",
+        "pa291/Lesson-2-US-Business-Model.md",
+        "pa291/Lesson-3-Laws-and-Regulations.md",
+        "pa291/Lesson-4-Interpreting-Fiscal-Data.md",
+        "pa291/Lesson-5-Commitment-and-Obligation.md",
+        "pa291/Lesson-6-Common-Obligating-Documents.md",
+        "pa291/Lesson-7-Processing-a-Voucher.md"
+      ]
     }
   ]
 }
