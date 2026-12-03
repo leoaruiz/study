@@ -200,3 +200,131 @@ Answers checked against the official FITSI answer key; three are corrected (Pre 
 | End 7 | Types and provisional levels | SP 800-60 |  |
 | End 8 | Protecting PII | SP 800-122 |  |
 | End 9 | Three Categorize tasks | Describe, categorize, review and approve |  |
+
+## Practice exam questions
+
+Rewritten from the handbook's pre- and post-assessment questions. Answers follow the official FITSI answer key.
+
+Q: What are the three security objectives under FISMA?
+- [ ] Confidentiality, Integrity, Authentication
+- [x] Confidentiality, Integrity, Availability
+- [ ] Containment, Integrity, Availability
+- [ ] Confidentiality, Impact, Availability
+Why: FISMA's definition of information security.
+
+Q: FIPS 199 applies to which systems?
+- [x] Unclassified and financial systems (not national security systems)
+- [ ] Classified systems
+- [ ] National security systems
+- [ ] Every system, with no exceptions
+Why: FIPS 199 excludes classified information and national security systems.
+
+Q: Where are a system's security controls documented?
+- [x] System Security Plan
+- [ ] Risk Assessment
+- [ ] Business Impact Assessment
+- [ ] Privacy Impact Assessment
+Why: The SSP describes the controls in place or planned.
+
+Q: After categorization, which publication sets the minimum security requirements for the category?
+- [ ] SP 800-37
+- [x] FIPS 200
+- [ ] SP 800-53
+- [ ] SP 800-122
+Why: FIPS 200 sets minimum requirements; SP 800-53 supplies the control catalog.
+
+Q: What are the three potential impact levels in FIPS 199?
+- [ ] Limited, Serious, Severe
+- [ ] None, Some, Much
+- [x] Low, Moderate, High
+- [ ] Minimal, Moderate, Significant
+Why: Limited/serious/severe describe the adverse effect of each level; they aren't the levels.
+
+Q: True or false: the standard control catalog now covers privacy requirements.
+- [x] True
+- [ ] False
+Why: SP 800-53 r4 added privacy controls in Appendix J.
+
+Q: Which is NOT a type of security control designation?
+- [ ] System-specific
+- [ ] Hybrid
+- [x] Derived
+- [ ] Common
+Why: The three designations are common, system-specific and hybrid.
+
+Q: When do you use a gap analysis in the RMF?
+- [x] When applying security to a legacy system
+- [ ] When there's an air gap to the network
+- [ ] When design and implementation are far apart in time
+- [ ] When the AO position is vacant
+Why: Applying the first three RMF steps to a legacy system is a gap analysis.
+
+Q: Who has primary responsibility for implementing the controls in the SSP?
+- [ ] Information owner
+- [ ] ISSO
+- [x] Information system owner
+- [ ] Authorizing official
+Why: SP 800-37 r1 Task 3-1 names the information system owner.
+
+Q: What is the first step in assigning impact levels for categorization?
+- [ ] Identify business impact
+- [x] Identify information types
+- [ ] Select provisional impact
+- [ ] Determine security objective
+Why: SP 800-60 step 1. Selecting provisional impact is step 2.
+
+Q: Which controls can be inherited by one or more systems?
+- [x] Common controls
+- [ ] Technical controls
+- [ ] Baseline controls
+- [ ] Inherited controls
+Why: "Inherited" describes a common control once a system uses it.
+
+Q: A control used in place of a recommended baseline control that gives equivalent protection is a:
+- [ ] Scoped control
+- [ ] Tailored control
+- [ ] Supplemental control
+- [x] Compensating control
+Why: Definition from SP 800-53.
+
+Q: What is the basis for identifying information types?
+- [x] OMB's Business Reference Model
+- [ ] Mission-specific functions
+- [ ] Management support category
+- [ ] Performance Reference Model
+Why: SP 800-60 Vol I, Paragraph 4.1.
+
+Q: What drives the level of effort for selecting and implementing controls?
+- [ ] Level of financial independence
+- [x] System importance and criticality
+- [ ] Overall impact level
+- [ ] Business impact level
+Why: Categorization reflects importance and criticality, which drive the effort.
+
+Q: Why were overlays introduced in SP 800-53 r4?
+- [ ] To replace outdated baselines
+- [x] To pre-tailor baselines for specific situations and reduce ad hoc tailoring
+- [ ] To let the AO pre-approve operation
+- [ ] To replace categorization
+Why: Overlays don't replace baselines or skip authorization.
+
+Q: Which NIST document lists information types with provisional impact levels?
+- [ ] SP 800-53
+- [ ] SP 800-53A
+- [x] SP 800-60
+- [ ] SP 800-61
+Why: SP 800-60 Volume II holds the information types.
+
+Q: Which publication guides protection of PII?
+- [ ] SP 800-22
+- [x] SP 800-122
+- [ ] SP 800-37
+- [ ] SP 800-39
+Why: SP 800-122, Guide to Protecting the Confidentiality of PII.
+
+Q: What are the three tasks of the RMF Categorize step (Revision 1)?
+- [ ] Categorize, impact level, risk determination
+- [x] Describe, categorize, review and approve
+- [ ] Determine risk, adjust impact, categorize
+- [ ] Identify, select impact, adjust impact
+Why: Adjusting impact happens inside the categorize task.

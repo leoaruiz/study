@@ -219,3 +219,152 @@ These are the handbook's own questions. Answers checked against the official FIT
 | End 10 | Two officials responsible for controls before authorization | AO and SAOP | AO signs the ATO; SAOP must review it (A-130 App. I) |
 | End 11 | FISCAM hierarchy, EXCEPT | Control objectives | Hierarchy is categories, critical elements, activities |
 | End 12 | Independence standards FISCAM recommends | Yellow Book | GAGAS |
+
+## Practice exam questions
+
+These are rewritten from the handbook's pre- and post-assessment questions. Answers follow the official FITSI answer key.
+
+Q: Which law makes agencies set up capital planning and investment control (CPIC) for IT purchases?
+- [ ] E-Government Act of 2002
+- [ ] FISMA 2014
+- [ ] GISRA
+- [x] Clinger-Cohen Act
+Why: Clinger-Cohen requires a process to maximize value and manage risk of IT acquisitions. The others add security to CPIC but don't mandate it.
+
+Q: Which law officially gave agencies a Chief Information Officer?
+- [ ] E-Government Act of 2002
+- [ ] FISMA 2014
+- [ ] GISRA
+- [x] Clinger-Cohen Act
+Why: The Paperwork Reduction Act created a "senior official"; Clinger-Cohen titled that official the CIO.
+
+Q: Which law requires an agency-wide information security program that is developed, documented and implemented?
+- [ ] E-Government Act of 2002, Section 208
+- [x] FISMA 2014
+- [ ] GISRA
+- [ ] Clinger-Cohen Act
+Why: FISMA Section 3554(b). FISMA 2002 started it, but it wasn't a choice.
+
+Q: Which law requires Privacy Impact Assessments for new IT?
+- [x] E-Government Act of 2002, Section 208
+- [ ] FISMA
+- [ ] Privacy Act of 1974
+- [ ] Clinger-Cohen Act
+Why: Section 208 tells each agency to conduct a PIA. The Privacy Act came first but didn't create PIAs.
+
+Q: Which law requires an annual evaluation of the security program by the IG or an independent external auditor?
+- [ ] E-Government Act, Title I
+- [x] FISMA 2014
+- [ ] GISRA
+- [ ] Clinger-Cohen Act
+Why: FISMA Section 3555(b) assigns the annual independent evaluation.
+
+Q: FISMA 2014 formally gives information security responsibilities to which pair?
+- [ ] Commerce and Justice
+- [x] DHS and OMB
+- [ ] Commerce and OMB
+- [ ] DHS and Justice
+Why: Section 3553 covers the Director of OMB and the Secretary of Homeland Security.
+
+Q: How often do CFO Act agencies send FISMA reporting data feeds?
+- [x] Monthly
+- [ ] Quarterly
+- [ ] Semi-annually
+- [ ] Annually
+Why: Monthly since January 1, 2011 (OMB M-10-15), repeated in every annual FISMA memo. Before that it was quarterly.
+
+Q: Which law told HHS to set standards for protecting electronic health information?
+- [ ] ARRA
+- [ ] HITECH
+- [x] HIPAA
+- [ ] ePHI
+Why: HIPAA Section 1173. HITECH is part of ARRA and came later; ePHI is a term, not a law.
+
+Q: Which OMB guidance created "ongoing authorization" and dropped the every-three-years reauthorization when conditions are met?
+- [ ] A-123
+- [x] A-130, Appendix I
+- [ ] A-127
+- [ ] A-136
+Why: A-130 Appendix I, Section 5.h.
+
+Q: True or false: current rules still require reauthorizing every federal system at least every three years.
+- [ ] True
+- [x] False
+Why: A-130 removed the three-year requirement when ongoing authorization (ISCM) is in place.
+
+Q: OMB requires vulnerability scanning tools for agency desktops to use which protocol?
+- [ ] SNMP
+- [ ] SMTP
+- [x] SCAP
+- [ ] LDAP
+Why: Security Content Automation Protocol, NIST SP 800-126.
+
+Q: After the 2006 VA laptop loss, OMB required several PII protections. Which one was NOT among them?
+- [ ] Encrypt all data on mobile devices
+- [ ] Two-factor remote access with one factor separate from the computer
+- [ ] 30-minute time-out for remote access and mobile devices
+- [x] Encrypt all server backup tapes
+Why: The measures compensate for leaving the physical protection of the agency. Server backup tapes weren't part of it.
+
+Q: Which directive requires a standard government-wide ID card for employees and contractors?
+- [ ] Real ID Act
+- [x] HSPD-12
+- [ ] Critical Infrastructure Protection Act
+- [ ] HSPD-24
+Why: HSPD-12, Common Identification Standard (the PIV card).
+
+Q: Who publishes the annual FISMA reporting metrics now?
+- [ ] OMB
+- [ ] Commerce
+- [ ] Justice
+- [x] DHS
+Why: DHS took this on after OMB M-10-28.
+
+Q: Agencies submit FISMA reports through which system?
+- [ ] CyberStat
+- [ ] FISMARpt
+- [x] CyberScope
+- [ ] CyberProtect
+Why: OMB M-10-15 named CyberScope. CyberStat is OMB's review sessions.
+
+Q: Where is the list of privacy controls for systems with PII?
+- [x] NIST SP 800-53 r4, Appendix J
+- [ ] Privacy Act of 1974
+- [ ] OMB M-14-04
+- [ ] FISM 14-01
+Why: Privacy controls were added in 800-53 Revision 4, Appendix J.
+
+Q: Which department audits private organizations that use electronic health systems?
+- [ ] GAO
+- [x] HHS
+- [ ] OMB
+- [ ] Justice
+Why: HITECH Section 13411 gives HHS periodic audits of covered entities and business associates.
+
+Q: Which OMB memo is the current guidance for responding to PII breaches?
+- [ ] M-17-09
+- [ ] M-16-24
+- [ ] M-07-16
+- [x] M-17-12
+Why: M-17-12 replaced M-07-16. M-17-09 is high value assets; M-16-24 is the SAOP role.
+
+Q: Which two officials must make sure controls are selected, implemented and assessed before a new system is authorized?
+- [ ] CISO and CIO
+- [x] AO and SAOP
+- [ ] CIO and AO
+- [ ] CISO and SAOP
+Why: The AO signs; A-130 requires the SAOP to review.
+
+Q: The FISCAM control hierarchy includes all of these EXCEPT:
+- [ ] Control activities
+- [x] Control objectives
+- [ ] Critical elements
+- [ ] Control categories
+Why: FISCAM's hierarchy is control categories, critical elements and control activities.
+
+Q: FISCAM points to which book's independence standards for FISMA audits?
+- [ ] White Book
+- [ ] Orange Book
+- [x] Yellow Book
+- [ ] Green Book
+Why: GAGAS, the Yellow Book. The Orange Book is TCSEC; the Green Book is internal control standards.

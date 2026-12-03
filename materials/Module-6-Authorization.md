@@ -104,3 +104,145 @@ All answers come from the official FITSI answer key.
 | Post 8 | Most likely reauthorization triggers | New server OS; new facility; possibly 3 years since ATO | New AO isn't a trigger |
 | Post 9 | Who submits packages | Common control provider and system owner |  |
 | Post 10 | Leveraged, insufficient info | Negotiate with the owning organization |  |
+
+## Practice exam questions
+
+Rewritten from the handbook's pre- and post-assessment questions. Answers follow the official FITSI answer key.
+
+Q: What are the three authorization approaches?
+- [ ] Beginning, interim and final
+- [x] Single, joint and leveraged
+- [ ] Low, moderate and high
+- [ ] Centralized, decentralized and mesh
+Why: SP 800-37 r1 Appendix F.8.
+
+Q: What must the authorization decision document contain?
+- [ ] Authentication decision, terms and conditions, termination date
+- [ ] Authorization decision, remediation terms, termination date
+- [ ] Authorization decision, terms and conditions, initiation date
+- [x] Authorization decision, terms and conditions, termination date
+Why: Plus risk executive input if provided.
+
+Q: Which document gives the results of assessing the controls in the security plan?
+- [ ] SSP
+- [x] SAR
+- [ ] SAOP
+- [ ] POA&M
+Why: The security assessment report, prepared by the assessor.
+
+Q: What makes up the security authorization package?
+- [ ] ST&E, risk management plan, SSP
+- [x] SSP, SAR and POA&M
+- [ ] Contingency plan, risk assessment, POA&M
+- [ ] SSP, SAR and contingency plan
+Why: SP 800-37 r1 Appendix F.1.
+
+Q: Which decision lets a system run in production with live data only to test it, for a set time?
+- [ ] IATO
+- [x] IATT
+- [ ] POA&M
+- [ ] Type authorization
+Why: Interim authorization to test.
+
+Q: 2015 guidance (now in A-130) added whose review before an ATO?
+- [ ] CIO
+- [ ] CISO
+- [x] SAOP
+- [ ] System owner
+Why: The SAOP reviews packages for systems that handle PII.
+
+Q: Which document should hold a robust set of actual weaknesses in the controls?
+- [x] POA&M
+- [ ] SAR
+- [ ] SSP
+- [ ] IATO
+Why: SP 800-37 r1 Appendix F.1.
+
+Q: True or false: the AO can delegate the authorization decision to the designated representative.
+- [ ] True
+- [x] False
+Why: The decision and signing the decision document are the only things the AO can't delegate.
+
+Q: What happens to a running system if the AO denies authorization?
+- [ ] The owner writes a POA&M and it keeps running
+- [ ] It keeps running while the owner appeals to the CIO
+- [x] Operation is halted immediately
+- [ ] It runs until the termination date
+Why: SP 800-37 r1 Appendix F.2.
+
+Q: Which authorization type do some agencies still use but OMB doesn't recognize?
+- [x] IATO
+- [ ] IATT
+- [ ] ATO
+- [ ] Type authorization
+Why: OMB's FAQ says no to interim authority to operate.
+
+Q: What two authorization decisions can an AO make?
+- [ ] Accept / Deny
+- [ ] Allow / Denial
+- [x] Authorize / Denial
+- [ ] Access / Type
+Why: Authorization to operate, or denial of authorization to operate.
+
+Q: Which is NOT one of the three key documents an AO uses?
+- [ ] SSP
+- [ ] POA&M
+- [x] IATO
+- [ ] SAR
+Why: IATO is an unofficial decision, not a document in the package.
+
+Q: What are grounds for denial of authorization?
+- [ ] PII in the system
+- [x] SAOP doesn't approve, or the AO finds the risk unacceptable
+- [ ] A contract protest
+- [ ] A change of AO
+Why: PII alone or a contract protest isn't grounds unless it creates unacceptable risk.
+
+Q: Formal reauthorization can be driven by which two factors?
+- [ ] Condition and time
+- [x] Time and event
+- [ ] Change and development
+- [ ] Laws and regulations
+Why: SP 800-37 r1 Appendix F.5.
+
+Q: An official decision to use identical copies of a system in specified environments is a:
+- [ ] IATO
+- [ ] IATT
+- [x] Type authorization
+- [ ] POA&M
+Why: Definition from SP 800-37 r1 Appendix F.2.
+
+Q: Which document gives specific dates for actions that reduce vulnerabilities?
+- [ ] SSP
+- [ ] SAR
+- [ ] SAOP
+- [x] POA&M
+Why: It lists tasks, resources, milestones and completion dates.
+
+Q: How are common controls handled in an authorization package?
+- [ ] They're skipped because they were already vetted
+- [x] Include their package or reference it
+- [ ] They're covered by the SAR already
+- [ ] The AO waives them
+Why: Owners document the inherited controls or reference the provider's plans.
+
+Q: Which would most likely trigger reauthorization?
+- [ ] A new AO is appointed
+- [x] Upgrading the server OS or moving to a new facility
+- [ ] A routine patch
+- [ ] An annual security awareness refresh
+Why: Significant changes trigger it. A new AO just reviews and signs a new decision document.
+
+Q: Who usually submits authorization packages?
+- [ ] Independent assessor and external service provider
+- [x] System owner and common control provider
+- [ ] CIO and AO
+- [ ] Assessor and system owner
+Why: Unless the CIO or AO designates otherwise.
+
+Q: In a leveraged authorization, if the owning organization's package lacks information, what usually happens?
+- [x] The leveraging organization negotiates for more information
+- [ ] It decides with what it has
+- [ ] It fills the gaps in-house
+- [ ] Its AO issues a denial right away
+Why: SP 800-37 r1 Appendix F.8. Denial is the last resort.
