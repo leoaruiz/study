@@ -1,7 +1,20 @@
-[
-  "Module-2-Federal-Laws.md",
-  "Module-3-Risk-Management-Framework.md",
-  "Module-4-Gap-Analysis.md",
-  "Module-5-Security-Assessments.md",
-  "Module-6-Authorization.md"
-]
+{
+  "courses": [
+    {
+      "id": "fitsp",
+      "name": "FITSP Auditor",
+      "files": [
+        "Module-2-Federal-Laws.md",
+        "Module-3-Risk-Management-Framework.md",
+        "Module-4-Gap-Analysis.md",
+        "Module-5-Security-Assessments.md",
+        "Module-6-Authorization.md"
+      ]
+    },
+    {
+      "id": "pa291",
+      "name": "PA291 Certifying Officer",
+      "files": []
+    }
+  ]
+}

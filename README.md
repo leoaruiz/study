@@ -2,8 +2,13 @@
 
 A web app that installs to your iPad Home Screen and works with no internet once installed.
 
+- **Two courses:** switch between FITSP Auditor and PA291 Certifying Officer at the top. Each has its own library, cards and progress.
+- **Today:** your streak, daily goal, and one-tap **Quick 10** (the 10 cards you most need, about 5 minutes).
 - **Library:** your study guides (.md) and course PDFs, stored on the iPad.
-- **Flashcards:** built automatically from each guide's numbered "Self-quiz" section (or any `Q:` / `A:` lines). Tap "Got it" or "Again", and cards you miss come back sooner.
+- **Flashcards:** built automatically from each guide's Self-check sections (or any `Q:` / `A:` lines). Cards you know come back after 1, 3, 7, 16, then 35 days; cards you miss come back right away.
+- **Exam:** timed multiple choice (10 to 100 questions), with a score, a by-topic breakdown and a review of what you missed. Missed questions go back into your flashcards.
+- **Match:** tap a question, then its answer, against the clock. Beat your best time.
+- **Progress:** streak calendar, weak spots ranked by how often you miss them (with a Drill button), mastery per guide, daily goal setting, and progress backup/restore.
 - **Pomodoro:** a 25-minute focus / 5-minute break timer in the top bar, with a chime.
 
 ## One-time setup (about 10 minutes)
@@ -30,6 +35,17 @@ To get files from your PC onto the iPad, use iCloud Drive, OneDrive or Google Dr
 
 ## Adding new study guides later
 - **Quickest:** tap **+ Add files** in the app.
-- **Or ship it with the app:** upload the .md file to the repository's `materials` folder and add its file name to `materials/index.json`. The app picks it up the next time it opens online.
+- **Or ship it with the app:** upload the .md file to the repository's `materials` folder (PA291 guides go in `materials/pa291/`) and add its path to that course's `files` list in `materials/index.json`. The app picks it up the next time it opens online.
+
+### Writing exam questions in a guide
+Any guide can include its own multiple-choice questions. Mark the right answer with `[x]`:
+
+```
+Q: Which document records the AO's decision?
+- [ ] SSP
+- [x] Authorization decision document
+- [ ] SAR
+Why: The decision document holds the decision, terms and conditions, and termination date.
+```
 
 If you change `index.html` or `sw.js`, bump `VERSION` at the top of `sw.js` so the iPad downloads the new version.

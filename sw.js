@@ -1,5 +1,5 @@
 // Offline cache for the Study app. Bump VERSION whenever you change app files.
-const VERSION = 'study-v3';
+const VERSION = 'study-v4';
 const CORE = [
   './', 'index.html', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
@@ -12,8 +12,9 @@ self.addEventListener('install', e => {
     const c = await caches.open(VERSION);
     await c.addAll(CORE);
     try {
-      const list = await (await fetch('materials/index.json')).json();
-      await c.addAll(list.map(f => 'materials/' + encodeURIComponent(f)));
+      const idx = await (await fetch('materials/index.json')).json();
+      const list = Array.isArray(idx) ? idx : idx.courses.flatMap(x => x.files);
+      await c.addAll(list.map(f => 'materials/' + f.split('/').map(encodeURIComponent).join('/')));
     } catch (err) {}
     self.skipWaiting();
   })());
