@@ -186,3 +186,147 @@ Answers checked against the official FITSI answer key; all of them matched. For 
 | End 8 | Early SDLC integration maximizes ROI through | Awareness of engineering challenges caused by mandatory controls |  |
 | End 9 | FedRAMP standardizes | Assessment, authorization and continuous monitoring for cloud |  |
 | End 10 | SP for ISCM | SP 800-137 |  |
+
+## Practice exam questions
+
+Rewritten from the handbook's pre- and post-assessment questions. Answers follow the official FITSI answer key.
+
+Q: What makes up an information system?
+- [ ] Hardware and software only
+- [ ] Processes only
+- [ ] People only
+- [x] All of these: technology, processes and people
+Why: SP 800-37: boundaries include the people, processes and technologies that support the mission.
+
+Q: Which threats does an information system face?
+- [ ] Environmental disruptions
+- [ ] Human errors
+- [ ] Cyber-attacks
+- [x] All of these
+Why: SP 800-39 lists purposeful attacks, environmental disruptions and human/machine errors.
+
+Q: In which SDLC phases should security requirements be considered?
+- [ ] Initiation and development only
+- [ ] Implementation only
+- [ ] Operations/maintenance only
+- [x] Every phase, including disposal
+Why: SP 800-64: security considerations are identified in each SDLC phase.
+
+Q: The PIA, BIA and security categorization all happen in which SDLC phase?
+- [x] Initiation
+- [ ] Development/Acquisition
+- [ ] Implementation
+- [ ] Operations/Maintenance
+Why: SP 800-64 puts categorize, assess business impact and assess privacy impact in Initiation.
+
+Q: Reauthorizations happen in which SDLC phase?
+- [ ] Initiation
+- [ ] Development/Acquisition
+- [ ] Implementation
+- [x] Operations/Maintenance
+Why: The initial authorization is in Implementation; REauthorization is during Operations/Maintenance.
+
+Q: Which approach keeps balancing protection of agency information against the cost of controls?
+- [x] Risk management approach
+- [ ] Change management approach
+- [ ] Configuration management approach
+- [ ] Software development life cycle
+Why: SP 800-64 defines the risk management approach this way.
+
+Q: Which two roles must be held by government personnel only?
+- [x] Senior Information Security Officer and Authorizing Official
+- [ ] System Architect and Security Engineer
+- [ ] SISO and System Architect
+- [ ] AO and Security Engineer
+Why: SP 800-39 Appendix D: the SISO and AO carry inherent U.S. Government authority.
+
+Q: Put the risk management process in order.
+- [ ] Assess, Frame, Respond, Monitor
+- [x] Frame, Assess, Respond, Monitor
+- [ ] Frame, Respond, Assess, Monitor
+- [ ] Assess, Respond, Frame, Monitor
+Why: FARM, from SP 800-39 Paragraph 2.1.
+
+Q: What are the official outcomes of an authorization decision?
+- [x] Authorization to operate and denial of authorization
+- [ ] ATO and interim ATO
+- [ ] ATO and interim authorization to test
+- [ ] Interim ATO and denial
+Why: SP 800-37 r1 recognizes only two decisions. OMB doesn't recognize IATO, and IATT is only for testing with live data.
+
+Q: What's the order of the six RMF steps (Revision 1)?
+- [x] Categorize, Select, Implement, Assess, Authorize, Monitor
+- [ ] Initiate, Select, Implement, Operate, Authorize, Monitor
+- [ ] Categorize, Select, Implement, Assess, Monitor, Disposal
+- [ ] Categorize, Select, Develop, Assess, Authorize, Monitor
+Why: SP 800-37 r1. Revision 2 adds Prepare in front, making seven.
+
+Q: Which publication replaced the original SP 800-30 as the source of risk management guidance?
+- [ ] SP 800-34 r1
+- [ ] SP 800-30 r1
+- [x] SP 800-39
+- [ ] SP 800-37 r1
+Why: SP 800-30 r1 now focuses on risk assessment in support of SP 800-39.
+
+Q: Which RMF role links system-level risk management to organization-level risk management?
+- [ ] Head of agency
+- [x] Risk executive (function)
+- [ ] CIO
+- [ ] SISO
+Why: SP 800-37 r1: the RMF links the two levels through a risk executive (function).
+
+Q: Applying the first three RMF steps to a legacy system is best described as a:
+- [ ] Risk assessment
+- [ ] Due diligence review
+- [x] Gap analysis
+- [ ] Capital planning exercise
+Why: It checks whether the necessary and sufficient controls have been selected and allocated.
+
+Q: What sets the scope of protection for an information system?
+- [ ] Net-centric architecture
+- [ ] Dynamic external subsystems
+- [x] System boundaries
+- [ ] System security plan
+Why: Well-defined boundaries establish the scope of protection. The SSP documents them.
+
+Q: What drives how much effort goes into the RMF tasks for a system?
+- [ ] Importance of the system
+- [ ] Criticality of the system
+- [ ] Security categorization
+- [x] All of these
+Why: Categorization reflects both importance and criticality, so "all of these" is best.
+
+Q: The RMF puts heavy emphasis on:
+- [ ] Documentation, certification and accreditation
+- [x] Selection, implementation and monitoring of security controls
+- [ ] Findings, recommendations and package assembly
+- [ ] SAR, SSP analysis and categorization review
+Why: The old C&A process was paperwork-heavy; the RMF focuses on the controls themselves.
+
+Q: Tier 2 of the risk management approach addresses risk at which level?
+- [ ] Organization
+- [ ] Information system
+- [x] Mission/business process
+- [ ] Application
+Why: Tier 1 is organization, Tier 2 mission/business process, Tier 3 information system.
+
+Q: Building security into the SDLC early maximizes return on investment partly through:
+- [x] Awareness of engineering challenges caused by mandatory controls
+- [ ] Information system registration
+- [ ] Assessment preparation
+- [ ] Security control implementation
+Why: SP 800-64 lists this as one of the ROI benefits.
+
+Q: FedRAMP standardizes what?
+- [ ] Ownership lines between an external entity and the agency
+- [x] Security assessment, authorization and continuous monitoring for cloud products and services
+- [ ] Risk management of all agency systems
+- [ ] Determination of dynamic subsystems
+Why: From the FedRAMP program description.
+
+Q: Which publication guides ISCM, the replacement for every-3-years reauthorization?
+- [ ] SP 800-37
+- [ ] SP 800-53
+- [ ] SP 800-64
+- [x] SP 800-137
+Why: SP 800-137, Information Security Continuous Monitoring.

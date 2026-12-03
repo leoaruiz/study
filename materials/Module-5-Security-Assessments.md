@@ -145,3 +145,138 @@ Answers come from the official FITSI answer key, except Post 10: that page didn'
 | Post 8 | Rigor and scope set by the level of | Assurance |  |
 | Post 9 | Primary responsibility for remediation | Security control assessor and information system owner | AO and CIO support |
 | Post 10 | OCIL is used to | Express determination statements in assessment procedures |  |
+
+## Practice exam questions
+
+Rewritten from the handbook's pre- and post-assessment questions. Answers follow the official FITSI answer key.
+
+Q: Where do you find assessment objects for each control, showing what is assessed and how?
+- [ ] SP 800-37 r1
+- [ ] SP 800-53 r4
+- [x] SP 800-53A r4
+- [ ] All of these
+Why: SP 800-53A gives the assessment procedures, objectives, methods and objects.
+
+Q: Which of these control activities does NOT involve people?
+- [ ] Exercising a contingency plan
+- [x] Locking accounts after failed logins
+- [ ] Reviewing audit logs
+- [ ] Moving backups offsite
+Why: AC-7 account lockout is automatic.
+
+Q: Which is NOT an SDLC phase?
+- [ ] Implementation
+- [x] Innovation
+- [ ] Disposal
+- [ ] Development/Acquisition
+Why: The five phases are initiation, development/acquisition, implementation/assessment, operations/maintenance and disposal.
+
+Q: Which is a valid assessment method?
+- [ ] Test
+- [ ] Examine
+- [ ] Interview
+- [x] All of these
+Why: The three methods are examine, interview and test.
+
+Q: Which statement about security assessments is FALSE?
+- [ ] Developers, owners, assessors, auditors and IGs all conduct them
+- [ ] They compile evidence on how well controls mitigate risk
+- [x] Assessors gather the evidence and then authorize risk acceptance
+- [ ] None of these is false
+Why: Accepting risk is part of the authorization decision, not the assessor's job.
+
+Q: Which effort was created to automate security control assessment?
+- [ ] CyberScan
+- [ ] OCIL
+- [x] SCAP
+- [ ] Retina
+Why: SCAP standardizes automated configuration, patch and compliance checking.
+
+Q: What's the order of the four tasks in the RMF Assess step (Revision 1)?
+- [x] Prepare, assess controls, report, remediate
+- [ ] Assess controls, prepare, remediate, report
+- [ ] Prepare, report, assess controls, remediate
+- [ ] Remediate, prepare, assess controls, report
+Why: Assessment preparation, control assessment, SAR, remediation actions.
+
+Q: Testing that a change didn't break unchanged parts of a system is called:
+- [ ] Compatibility testing
+- [x] Regression testing
+- [ ] Artifact testing
+- [ ] Beta testing
+Why: SP 800-64 mentions regression testing after an application is enhanced or changed.
+
+Q: True or false: you may need more than one method to assess a single control.
+- [x] True
+- [ ] False
+Why: SP 800-53A notes a single method may not give enough evidence.
+
+Q: Which practice reduces the effort to assess controls?
+- [ ] Assess enhancements first; if they pass, the base control passes
+- [x] Maximize use of common controls
+- [ ] Assess a random sample of controls
+- [ ] None of these
+Why: Common controls assessed under their own plan don't need to be re-assessed.
+
+Q: Which publication is written to support control assessments within the RMF?
+- [ ] SP 800-60 Volume II
+- [ ] SP 800-33
+- [x] SP 800-53A
+- [ ] SP 800-39
+Why: From the SP 800-53A foreword.
+
+Q: Which is NOT a security assessment method?
+- [ ] Examine
+- [x] Review
+- [ ] Interview
+- [ ] Test
+Why: Reviewing is part of the examine method, not a method of its own.
+
+Q: A body of evidence organized into an argument that a claim about a system holds is a:
+- [ ] Security assessment report
+- [ ] Artifact of trustworthiness
+- [x] Assurance case
+- [ ] Determination statement
+Why: Definition from SP 800-53A Paragraph 2.3.
+
+Q: Which statements tie assessment results back to the control's requirements?
+- [ ] Assessment objectives
+- [ ] Procedure statements
+- [ ] Assurance case
+- [x] Determination statements
+Why: Determination statements ensure traceability to the control functionality.
+
+Q: Which method means reviewing, inspecting, observing, studying or analyzing objects?
+- [ ] Review
+- [x] Examine
+- [ ] Interview
+- [ ] Test
+Why: SP 800-53A definition of examine.
+
+Q: What two factors matter most in choosing a control assessor?
+- [x] Independence and expertise
+- [ ] Trustworthiness and experience
+- [ ] Expertise and trustworthiness
+- [ ] Experience and independence
+Why: SP 800-53A Paragraph 3.1.
+
+Q: In which SDLC phase are controls least likely to be assessed?
+- [ ] Disposal
+- [ ] Operations/Maintenance
+- [ ] Development/Acquisition
+- [x] Initiation
+Why: Nothing has been implemented yet in Initiation.
+
+Q: The rigor and scope of an assessment are set by the level of desired:
+- [x] Assurance
+- [ ] Authorization
+- [ ] Risk
+- [ ] Threat
+Why: Depth and coverage rise with assurance requirements.
+
+Q: Who has primary responsibility for remediation in the Assess step?
+- [ ] AO and CIO
+- [x] System owner (or common control provider) and control assessor
+- [ ] CIO and system owner
+- [ ] AO and control assessor
+Why: SP 800-37 r1 Task 4-4.
